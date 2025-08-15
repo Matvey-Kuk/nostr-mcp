@@ -4,6 +4,7 @@ A Model Context Protocol (MCP) server that enables AI models to interact with No
 
 Censorship resistance matters, even for LLMs.
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/AbdelStark/nostr-mcp)](https://archestra.ai/mcp-catalog/AbdelStark__nostr-mcp)
 [![smithery badge](https://smithery.ai/badge/@AbdelStark/nostr-mcp)](https://smithery.ai/server/@AbdelStark/nostr-mcp)
 [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![MCP](https://img.shields.io/badge/MCP-Protocol-blue?style=flat-square)](https://github.com/modelcontextprotocol/typescript-sdk)
